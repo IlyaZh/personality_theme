@@ -1,0 +1,7 @@
+docs/
+.DS_Store
+ghost/
+**.zip
+**/node_modules/
+pack.sh
+index.hbs
