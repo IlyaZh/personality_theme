@@ -63,6 +63,10 @@
                 {
                     "label": "PostgreSQL",
                     "style": "secondary"
+                },
+                {
+                    "label": "Performance Tuning",
+                    "style": "accent"
                 }
             ]
         },
@@ -76,8 +80,12 @@
                     "style": "primary"
                 },
                 {
-                    "label": "Go",
+                    "label": "C#",
                     "style": "secondary"
+                },
+                {
+                    "label": "Go",
+                    "style": "accent"
                 }
             ]
         },
@@ -93,6 +101,10 @@
                 {
                     "label": "Observability",
                     "style": "info"
+                },
+                {
+                    "label": "High Availability",
+                    "style": "secondary"
                 }
             ]
         }
@@ -285,5 +297,10 @@
         "linkedin": "linkedin.com/in/iliazhitenev",
         "github": "github.com/IlyaZh",
         "location": "Belgrade, Serbia • Open to EU relocation"
+    },
+    "footer": {
+        "text": "Senior Software Engineer @ Microsoft | C++, Go, C# | Building Mission-Critical Distributed Systems"
+
+"
     }
 }
