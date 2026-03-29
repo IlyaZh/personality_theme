@@ -7,6 +7,7 @@
 /* CSS Variables */
 :root {
     /* Main company colors */
+    --experience-microsoft: #0078d4;      /* Blue for Microsoft */
     --experience-yandex-primary: #3b82f6;    /* Blue for Yandex Eats */
     --experience-yandex-secondary: #8b5cf6;  /* Purple for Yandex Eats */
     --experience-kontinent: #f59e0b;         /* Orange for KONTINENT */
@@ -15,6 +16,7 @@
     
     /* Badge colors */
     --experience-badge-primary: #6b7280;     /* Gray for main period badges */
+    --experience-badge-microsoft: var(--experience-microsoft);
     --experience-badge-yandex-senior: var(--experience-yandex-primary);
     --experience-badge-yandex-engineer: var(--experience-yandex-secondary);
     --experience-badge-kontinent: var(--experience-kontinent);
@@ -22,6 +24,7 @@
     --experience-badge-research: var(--experience-research);
     
     /* Border colors */
+    --experience-border-microsoft: var(--experience-microsoft);
     --experience-border-yandex-senior: var(--experience-yandex-primary);
     --experience-border-yandex-engineer: var(--experience-yandex-secondary);
     --experience-border-kontinent: var(--experience-kontinent);
@@ -982,6 +985,12 @@ html, body {
     color: white !important;
 }
 
+/* Microsoft badges */
+.experience-badge-microsoft {
+    background-color: var(--experience-badge-microsoft) !important;
+    color: white !important;
+}
+
 /* Yandex Eats badges */
 .experience-badge-yandex-senior {
     background-color: var(--experience-badge-yandex-senior) !important;
@@ -1009,6 +1018,10 @@ html, body {
 .experience-badge-research {
     background-color: var(--experience-badge-research) !important;
     color: white !important;
+}
+
+.experience-border-microsoft {
+    border-color: var(--experience-border-microsoft) !important;
 }
 
 /* Experience border classes */

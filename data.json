@@ -1,102 +1,123 @@
 {
     "hero": {
         "points": [
-            "11+ years in software engineering",
-            "3+ years focused on scalable distributed backend systems"
+            "Senior Software Engineer at Microsoft (Azure SQL)",
+            "12+ years of engineering excellence",
+            "Expert in high-scale distributed systems and performance-critical C++/Go/C#"
         ]
     },
     "about": {
         "description": [
-            "Hello! I'm a Senior Software Engineer with 11+ years of total engineering experience, including 3+ years specializing in building and modernizing high-traffic backend systems for large-scale B2C platforms. My journey began in embedded systems and desktop applications, giving me a strong foundation in performance-critical programming.",
-            "I specialize in distributed systems architecture, performance optimization, and monolith decomposition, with expert knowledge of Go, C++, PostgreSQL, gRPC, and cloud-native technologies like Kubernetes. I transform complex technical challenges into reliable, high-performance software that drives business outcomes. Currently working at Yandex, based in Belgrade, Serbia."
+            "Hello! I'm a Senior Software Engineer at Microsoft with 12+ years of experience. My career has evolved from building performance-critical embedded systems to architecting massive-scale cloud infrastructure and distributed B2C platforms.",
+            "I specialize in the 'engine room' of software: distributed systems architecture, performance optimization, and high-availability services. Having navigated the complexities of hyper-growth at Yandex Eats, I am now focused on building the future of cloud databases at Azure SQL. Based in Belgrade, Serbia."
         ],
         "tags": [
             {
-                "label": "Go",
+                "label": "Scalability & Performance",
                 "style": "primary"
             },
             {
-                "label": "C++",
+                "label": "Cloud Infrastructure",
                 "style": "secondary"
             },
             {
-                "label": "PostgreSQL",
+                "label": "C++ / Go / C#",
                 "style": "accent"
             },
             {
-                "label": "Kubernetes",
+                "label": "RDBMS Internals",
                 "style": "info"
             }
         ],
         "stats": [
             {
-                "label": "Projects Shipped",
-                "value": "15+",
-                "icon": "fa-rocket",
+                "label": "Total Experience",
+                "value": "12+ years",
+                "icon": "fa-clock",
                 "color": "primary"
             },
             {
-                "label": "Total Experience",
-                "value": "11+ years",
-                "icon": "fa-clock",
-                "color": "secondary"
-            },
-            {
-                "label": "Backend Focus",
-                "value": "3+ years",
+                "label": "Cloud & Infra Focus",
+                "value": "4+ years",
                 "icon": "fa-server",
                 "color": "accent"
+            },
+            {
+                "label": "Projects Shipped",
+                "value": "18+",
+                "icon": "fa-rocket",
+                "color": "secondary"
             }
         ]
     },
     "skills": [
         {
-            "icon": "fa-laptop-code",
-            "title": "Backend Development",
-            "text": "Go, C++, gRPC, Microservices, Distributed Systems (3+ years focus)",
+            "icon": "fa-database",
+            "title": "Database & Storage Engines",
+            "text": "RDBMS Internals, Azure SQL, PostgreSQL, MySQL, Performance Tuning",
             "tags": [
                 {
-                    "label": "Go",
+                    "label": "SQL",
                     "style": "primary"
                 },
                 {
-                    "label": "C++",
+                    "label": "PostgreSQL",
                     "style": "secondary"
                 }
             ]
         },
         {
-            "icon": "fa-server",
-            "title": "Infrastructure & Cloud",
-            "text": "Kubernetes, Docker, CI/CD, Cloud-Native Technologies",
+            "icon": "fa-laptop-code",
+            "title": "Backend Development",
+            "text": "C++, Go, C#, gRPC, Microservices, Distributed Systems",
             "tags": [
                 {
-                    "label": "Kubernetes",
-                    "style": "accent"
+                    "label": "C++",
+                    "style": "primary"
                 },
                 {
-                    "label": "Docker",
-                    "style": "info"
+                    "label": "Go",
+                    "style": "secondary"
                 }
             ]
         },
         {
-            "icon": "fa-cloud",
-            "title": "DevOps & Infrastructure",
-            "text": "CI/CD, GitHub Actions, TeamCity, Docker, Kubernetes, Cloud-Native",
+            "icon": "fa-shield-halved",
+            "title": "Scalability & Resilience",
+            "text": "High Availability (HA), Fault Tolerance, Disaster Recovery, Performance Monitoring & Observability",
             "tags": [
                 {
-                    "label": "Kubernetes",
-                    "style": "warning"
+                    "label": "Reliability",
+                    "style": "accent"
                 },
                 {
-                    "label": "CI/CD",
-                    "style": "primary"
+                    "label": "Observability",
+                    "style": "info"
                 }
             ]
         }
     ],
     "experience": [
+        {
+            "from": "Mar 2026",
+            "to": "Present",
+            "icon": "fa-cloud",
+            "style": "experience-border-microsoft",
+            "company": "Microsoft",
+            "location": "Belgrade, Serbia",
+            "description": "Azure SQL is a mission-critical, globally distributed RDBMS service, operating at a massive scale comparable to Amazon RDS or Google Cloud SQL.",
+            "stages": [
+                {
+                    "from": "Mar 2026",
+                    "to": "Present",
+                    "title": "Senior Software Engineer - Azure SQL",
+                    "subtitle": "Cloud Database Service Development",
+                    "achievements": [
+                        "Contributing to the core scalability and reliability of Azure SQL services."
+                    ]
+                }
+            ]
+        },
         {
             "from": "Jul 2022",
             "to": "Mar 2026",
@@ -238,8 +259,8 @@
     ],
     "career_focus": {
         "icon": "fa-bullseye",
-        "title": "Growing in Backend Engineering",
-        "description": "My journey from embedded systems to backend development has given me a unique perspective on performance-critical programming. I specialize in transforming complex technical challenges into reliable, high-performance software that drives business outcomes. Currently focused on developing scalable, high-impact features for consumer-facing services at scale.",
+        "title": "Cloud Infrastructure & Database Internals",
+        "description": "After a decade of building everything from hardware drivers to high-traffic B2C backends, I am now doubling down on mission-critical distributed infrastructure. My focus is on making massive distributed systems more predictable, performant, and resilient.",
         "badges": [
             {
                 "style": "primary",
@@ -247,7 +268,7 @@
             },
             {
                 "style": "secondary",
-                "label": "Monolith Decomposition"
+                "label": "Database Internals"
             },
             {
                 "style": "accent",
