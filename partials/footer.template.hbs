@@ -23,17 +23,16 @@
                         <i class="fab fa-linkedin text-2xl"></i>
                     </a>
                     <%}%>
-                        <% if(contacts.github) { %><a href="https://<%= contacts.github %>" target="_blank"
-                                class="btn btn-ghost btn-circle" aria-label="GitHub">
-                                <i class="fab fa-github text-2xl"></i>
-                            </a>
-                            <%}%>
-                                <% if(contacts.email) { %>
-                                    <a href="mailto:<%= contacts.email %>" class="btn btn-ghost btn-circle"
-                                        aria-label="Email">
-                                        <i class="fas fa-envelope text-xl"></i>
-                                    </a>
-                                    <%}%>
+                    <% if(contacts.github) { %><a href="https://<%= contacts.github %>" target="_blank"
+                            class="btn btn-ghost btn-circle" aria-label="GitHub">
+                        <i class="fab fa-github text-2xl"></i>
+                    </a>
+                    <%}%>
+                    <% if(contacts.email) { %><a href="mailto:<%= contacts.email %>" class="btn btn-ghost btn-circle"
+                            aria-label="Email">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </a>
+                    <%}%>
             </div>
         </nav>
         <%}%>
