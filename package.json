@@ -66,66 +66,70 @@
             "show_featured_posts": {
                 "type": "boolean",
                 "default": true,
-                "group": "blog"
+                "group": "post"
             },
             "show_author_bio": {
                 "type": "boolean",
                 "default": true,
-                "group": "posts"
+                "group": "homepage"
             },
             "show_share_buttons": {
                 "type": "boolean",
                 "default": true,
-                "group": "posts"
+                "group": "post"
             },
             "show_related_posts": {
                 "type": "boolean",
                 "default": true,
-                "group": "posts"
+                "group": "post"
             },
             "show_announcement_bar": {
                 "type": "boolean",
                 "default": true,
-                "group": "header"
+                "group": "post"
             },
             "show_search": {
                 "type": "boolean",
                 "default": true,
-                "group": "header"
+                "group": "post"
             },
             "show_resume_button": {
                 "type": "boolean",
                 "default": true,
-                "group": "header"
+                "group": "homepage"
             },
             "show_social_links": {
                 "type": "boolean",
                 "default": true,
-                "group": "footer"
+                "group": "post"
             },
             "personal_photo": {
-                "type": "image"
+                "type": "image",
+                "group": "homepage"
             },
             "personal_name": {
                 "type": "text",
-                "default": "Enter your name here"
+                "default": "Enter your name here",
+                "group": "homepage"
             },
             "personal_title": {
                 "type": "text",
-                "default": "Enter your title here"
+                "default": "Enter your title here",
+                "group": "homepage"
             },
             "resume_link": {
                 "type": "text",
-                "default": "https://google.com"
+                "default": "https://google.com",
+                "group": "homepage"
             },
             "formspree_endpoint": {
                 "type": "text",
                 "default": "#",
-                "group": "forms"
+                "group": "homepage"
             },
             "favicon": {
                 "type": "image",
-                "group": "customization",
+                "group": "homepage",
                 "description": "Upload your custom favicon. Recommended formats: ICO, PNG, SVG. Optimal size: 32x32 pixels."
             }
         }
