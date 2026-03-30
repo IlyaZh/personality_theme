@@ -2,7 +2,7 @@
 <footer class="footer footer-center p-10 bg-base-300 text-base-content">
     <aside>
         <p class="font-bold text-lg">{{@site.title}}</p>
-        <p>Senior Software Engineer | Go, C++, Kubernetes, Cloud | Building Scalable Distributed Systems</p>
+        <p><%= footer.text %></p>
         <p class="text-sm opacity-70">© 2024 - All rights reserved</p>
     </aside>
     {{#if @site.secondary_navigation}}
@@ -21,15 +21,19 @@
                 <% if(contacts.linkedin) { %><a href="https://<%= contacts.linkedin %>" target="_blank"
                         class="btn btn-ghost btn-circle" aria-label="LinkedIn">
                         <i class="fab fa-linkedin text-2xl"></i>
-                </a><%}%>
-                <% if(contacts.github) { %><a href="https://<%= contacts.github %>" target="_blank"
+                    </a>
+                    <%}%>
+                        <% if(contacts.github) { %><a href="https://<%= contacts.github %>" target="_blank"
                                 class="btn btn-ghost btn-circle" aria-label="GitHub">
                                 <i class="fab fa-github text-2xl"></i>
-                </a><%}%><% if(contacts.email) { %>
-                <a href="mailto:<%= contacts.email %>"
-                                        class="btn btn-ghost btn-circle" aria-label="Email">
+                            </a>
+                            <%}%>
+                                <% if(contacts.email) { %>
+                                    <a href="mailto:<%= contacts.email %>" class="btn btn-ghost btn-circle"
+                                        aria-label="Email">
                                         <i class="fas fa-envelope text-xl"></i>
-                </a><%}%>
+                                    </a>
+                                    <%}%>
             </div>
         </nav>
         <%}%>
