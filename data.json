@@ -122,10 +122,12 @@
                 {
                     "from": "Mar 2026",
                     "to": "Present",
-                    "title": "Senior Software Engineer - Azure SQL",
+                    "title": "Senior Software Engineer - Azure SQL MI (Performance)",
                     "subtitle": "Cloud Database Service Development",
                     "achievements": [
-                        "Contributing to the core scalability and reliability of Azure SQL services."
+                        "Contributing to telemetry parity initiatives between Azure SQL DB and SQL MI to enhance native diagnostics",
+                        "Engineering instance-level performance metric calculations in the C++ database engine across diverse hardware tiers",
+                        "Configuring cross-service telemetry pipelines to deliver real-time performance signals to the Azure Portal"
                     ]
                 }
             ]
@@ -145,7 +147,7 @@
                     "title": "Senior Software Engineer - B2C Department",
                     "subtitle": "Distributed Systems & Consumer-Facing Services",
                     "achievements": [
-                        "Recently transferred to B2C department to apply expertise in distributed systems",
+                        "Transferred to the B2C department to lead critical stability, checkout architecture, and data privacy initiatives",
                         "Focus on developing scalable, high-impact features for core consumer-facing services",
                         "Working on product challenges at scale comparable to major delivery platforms"
                     ]
