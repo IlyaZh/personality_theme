@@ -152,9 +152,9 @@
                 </a>
                 
                 {{!-- Category buttons - use JavaScript for active state --}}
-                <a href="{{@site.url}}/blog/mainstream/" class="btn btn-outline category-btn" data-category="mainstream">
+                <a href="{{@site.url}}/blog/systems-internals/" class="btn btn-outline category-btn" data-category="systems-internals">
                     <i class="fas fa-newspaper mr-2"></i>
-                    Mainstream
+                    Systems & Internals
                 </a>
                 <a href="{{@site.url}}/blog/growth/" class="btn btn-outline category-btn" data-category="growth">
                     <i class="fas fa-chart-line mr-2"></i>
@@ -181,7 +181,7 @@
                     {{else}}
                     <figure class="px-6 pt-6">
                         <div class="w-full h-48 bg-gradient-to-br from-slate-600 to-slate-700 rounded-xl flex items-center justify-center">
-                            {{#has tag="mainstream"}}
+                            {{#has tag="systems-internals"}}
                                 <i class="fas fa-newspaper text-4xl text-white"></i>
                             {{/has}}
                             {{#has tag="growth"}}

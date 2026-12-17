@@ -134,6 +134,8 @@
 
 <!-- Related Posts -->
 {{#if @custom.show_related_posts}}
+{{#post}}
+{{#if primary_tag}}
 {{#get "posts" filter="tag:{{primary_tag.slug}}+id:-{{id}}" limit="3" as |related_posts|}}
 {{#if related_posts}}
 <section class="py-16 bg-base-200">
@@ -168,6 +170,8 @@
 </section>
 {{/if}}
 {{/get}}
+{{/if}}
+{{/post}}
 {{/if}}
 
 <!-- Back to Blog -->

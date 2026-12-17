@@ -4,10 +4,10 @@ routes:
     template: index
 
   # Блог перемещается на /blog (home.hbs)
-  /blog/mainstream/:
+  /blog/systems-internals/:
     template: home
     controller: channel
-    filter: primary_tag:[mainstream]
+    filter: primary_tag:[systems-internals]
   /blog/growth/:
     template: home
     controller: channel
