@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.0.8
+
+### Fixes
+- Fixed Ghost NQL filter error (`tag:+id:-`) on posts in `post.hbs` by wrapping the Related Posts block in `{{#post}}` and checking `{{#if primary_tag}}`
+
+## 1.0.7
+
+### Features & Changes
+- Updated blog category from `mainstream` to `systems-internals` in `routes.yaml` and templates
+- Updated links for the `thoughts` section
+- Added `Makefile` to sync and merge updates from the upstream template repository
+
+### Maintenance
+- Updated GitHub Actions workflow (`deploy-theme.yaml`) to latest action versions
+- Removed unused `fs` dependency and updated `package-lock.json`
+- Updated personal data and experience in `data.json`
+
+## 1.0.6
+
+### Features & Fixes
+- Updated header structure in `page.hbs` and added font variables in CSS
+- Enhanced footer template with scroll-to-top functionality and updated favicon handling
+- Removed static education block and refactored personal/resume content in `data.json`
+- Added template usage and upstream sync instructions in `README.md`
+
 ## 1.0.5
 
 ### Features
